@@ -19,7 +19,7 @@ mobileMenu.querySelectorAll("a").forEach((link) => {
 
 // Project filters
 const filters = document.querySelectorAll(".filter");
-const projects = document.querySelectorAll(".project");
+const projects = document.querySelectorAll(".proj-card");
 
 filters.forEach((btn) => {
   btn.addEventListener("click", () => {
@@ -27,7 +27,7 @@ filters.forEach((btn) => {
     btn.classList.add("active");
     const cat = btn.dataset.filter;
     projects.forEach((p) => {
-      const show = cat === "all" || p.dataset.cat === cat;
+      const show = cat === "all" || p.dataset.cat.split(" ").includes(cat);
       p.classList.toggle("hidden", !show);
     });
   });

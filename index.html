@@ -167,7 +167,7 @@
         <div class="section-head reveal">
           <span class="eyebrow">Portfolio</span>
           <h2>Selected Projects</h2>
-          <p>Real work from our sites in Nairobi. Each card shows the project name, the place, and the work done.</p>
+          <p>Real work from our sites in Nairobi. Each project shows the name, the place, and the work done.</p>
         </div>
 
         <div class="filters reveal" role="group" aria-label="Project filters">
@@ -179,169 +179,147 @@
           <button class="filter" data-filter="building">Building Works</button>
         </div>
 
-        <div class="projects-grid" id="projectsGrid">
+        <div class="projects-list" id="projectsList">
 
           <!-- Radisson Blu -->
-          <figure class="project reveal" data-cat="building">
-            <img src="images/project-epoxy.jpg" alt="Epoxy floor in a service room at Radisson Blu" loading="lazy" />
-            <figcaption>
-              <em>Radisson Blu</em>
-              <strong>Epoxy Floor Works</strong>
-              <span class="p-loc">Lower Kabete Road, opposite Sarit Centre, Nairobi</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="hospitality">
-            <img src="images/project-lounge.jpg" alt="Hotel lounge with painted walls at Radisson Blu" loading="lazy" />
-            <figcaption>
-              <em>Radisson Blu</em>
-              <strong>Painting Works</strong>
-              <span class="p-loc">Lower Kabete Road, opposite Sarit Centre, Nairobi</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="tiling">
-            <img src="images/project-bathroom.jpg" alt="Bathtub and wall tiles at Radisson Blu" loading="lazy" />
-            <figcaption>
-              <em>Radisson Blu</em>
-              <strong>Bathtub &amp; Wall Tiles</strong>
-              <span class="p-loc">Lower Kabete Road, opposite Sarit Centre, Nairobi</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="cabinetry">
-            <img src="images/project-hotel-room.jpg" alt="Hotel room TV cabinet at Radisson Blu" loading="lazy" />
-            <figcaption>
-              <em>Radisson Blu</em>
-              <strong>TV Cabinet Works</strong>
-              <span class="p-loc">Lower Kabete Road, opposite Sarit Centre, Nairobi</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="cabinetry">
-            <img src="images/project-vanity.jpg" alt="Toilet counter top at Radisson Blu" loading="lazy" />
-            <figcaption>
-              <em>Radisson Blu</em>
-              <strong>Toilet Counter Top</strong>
-              <span class="p-loc">Lower Kabete Road, opposite Sarit Centre, Nairobi</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="cabinetry">
-            <img src="images/project-wardrobe.jpg" alt="Built-in wardrobe at Radisson Blu" loading="lazy" />
-            <figcaption>
-              <em>Radisson Blu</em>
-              <strong>Wardrobe</strong>
-              <span class="p-loc">Lower Kabete Road, opposite Sarit Centre, Nairobi</span>
-            </figcaption>
-          </figure>
+          <article class="proj-card reveal" data-cat="hospitality tiling cabinetry building">
+            <div class="proj-gallery">
+              <figure class="proj-cover">
+                <img src="images/project-lounge.jpg" alt="Painted hotel lounge at Radisson Blu" loading="lazy" />
+              </figure>
+              <div class="proj-thumbs">
+                <figure><img src="images/project-epoxy.jpg" alt="Epoxy floor at Radisson Blu" loading="lazy" /></figure>
+                <figure><img src="images/project-bathroom.jpg" alt="Bathtub and wall tiles at Radisson Blu" loading="lazy" /></figure>
+                <figure><img src="images/project-hotel-room.jpg" alt="TV cabinet in a hotel room at Radisson Blu" loading="lazy" /></figure>
+                <figure><img src="images/project-vanity.jpg" alt="Toilet counter top at Radisson Blu" loading="lazy" /></figure>
+                <figure><img src="images/project-wardrobe.jpg" alt="Built-in wardrobe at Radisson Blu" loading="lazy" /></figure>
+              </div>
+            </div>
+            <div class="proj-info">
+              <span class="proj-index">01</span>
+              <h3>Radisson Blu</h3>
+              <p class="proj-loc">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <span>Lower Kabete Road, opposite Sarit Centre, Nairobi</span>
+              </p>
+              <p class="proj-label">Work done</p>
+              <ul class="proj-works">
+                <li>Epoxy floor</li>
+                <li>Painting</li>
+                <li>Bathtub and wall tiles</li>
+                <li>TV cabinet</li>
+                <li>Toilet counter top</li>
+                <li>Wardrobe</li>
+              </ul>
+            </div>
+          </article>
 
           <!-- Britam Service Apartment -->
-          <figure class="project reveal" data-cat="hospitality">
-            <img src="images/hero-reception.jpg" alt="Hotel reception at Britam Service Apartment" loading="lazy" />
-            <figcaption>
-              <em>Britam Service Apartment</em>
-              <strong>Hotel Reception</strong>
-              <span class="p-loc">Nyangumi Road, Kilimani, Nairobi (Somerset West View)</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="ceilings">
-            <img src="images/project-ceiling.jpg" alt="TNG ceiling in the lounge at Britam Service Apartment" loading="lazy" />
-            <figcaption>
-              <em>Britam Service Apartment</em>
-              <strong>TNG Ceiling</strong>
-              <span class="p-loc">Nyangumi Road, Kilimani, Nairobi (Somerset West View)</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="ceilings">
-            <img src="images/project-gypsum.jpg" alt="Gypsum ceiling works at Britam Service Apartment" loading="lazy" />
-            <figcaption>
-              <em>Britam Service Apartment</em>
-              <strong>Gypsum Ceiling Works</strong>
-              <span class="p-loc">Nyangumi Road, Kilimani, Nairobi (Somerset West View)</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="tiling">
-            <img src="images/project-floor-tiles.jpg" alt="Floor tile works in the lobby at Britam Service Apartment" loading="lazy" />
-            <figcaption>
-              <em>Britam Service Apartment</em>
-              <strong>Floor Tile Works</strong>
-              <span class="p-loc">Nyangumi Road, Kilimani, Nairobi (Somerset West View)</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="tiling">
-            <img src="images/project-corridor.jpg" alt="Corridor tile works and painting at Britam Service Apartment" loading="lazy" />
-            <figcaption>
-              <em>Britam Service Apartment</em>
-              <strong>Corridor Tiles &amp; Painting</strong>
-              <span class="p-loc">Nyangumi Road, Kilimani, Nairobi (Somerset West View)</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="building">
-            <img src="images/project-stairs.jpg" alt="Stairs tiles and railing works at Britam Service Apartment" loading="lazy" />
-            <figcaption>
-              <em>Britam Service Apartment</em>
-              <strong>Stairs Tiles &amp; Railing Works</strong>
-              <span class="p-loc">Nyangumi Road, Kilimani, Nairobi (Somerset West View)</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="building">
-            <img src="images/project-partition.jpg" alt="Glass partition with frosting film at Britam Service Apartment" loading="lazy" />
-            <figcaption>
-              <em>Britam Service Apartment</em>
-              <strong>Tile Works &amp; Frosting Film</strong>
-              <span class="p-loc">Nyangumi Road, Kilimani, Nairobi (Somerset West View)</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="building">
-            <img src="images/project-building.jpg" alt="Britam Service Apartment building in Nairobi" loading="lazy" />
-            <figcaption>
-              <em>Britam Service Apartment</em>
-              <strong>Apartment Works</strong>
-              <span class="p-loc">Nyangumi Road, Kilimani, Nairobi (Somerset West View)</span>
-            </figcaption>
-          </figure>
+          <article class="proj-card reveal" data-cat="hospitality tiling ceilings building">
+            <div class="proj-gallery">
+              <figure class="proj-cover">
+                <img src="images/hero-reception.jpg" alt="Hotel reception at Britam Service Apartment" loading="lazy" />
+              </figure>
+              <div class="proj-thumbs">
+                <figure><img src="images/project-ceiling.jpg" alt="TNG ceiling at Britam Service Apartment" loading="lazy" /></figure>
+                <figure><img src="images/project-gypsum.jpg" alt="Gypsum ceiling at Britam Service Apartment" loading="lazy" /></figure>
+                <figure><img src="images/project-floor-tiles.jpg" alt="Floor tiles at Britam Service Apartment" loading="lazy" /></figure>
+                <figure><img src="images/project-corridor.jpg" alt="Corridor tiles and painting at Britam Service Apartment" loading="lazy" /></figure>
+                <figure><img src="images/project-stairs.jpg" alt="Stairs tiles and railing at Britam Service Apartment" loading="lazy" /></figure>
+                <figure><img src="images/project-partition.jpg" alt="Glass partition with frosting film at Britam Service Apartment" loading="lazy" /></figure>
+                <figure><img src="images/project-building.jpg" alt="Britam Service Apartment building in Nairobi" loading="lazy" /></figure>
+              </div>
+            </div>
+            <div class="proj-info">
+              <span class="proj-index">02</span>
+              <h3>Britam Service Apartment</h3>
+              <p class="proj-loc">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <span>Nyangumi Road, Kilimani, Nairobi (Somerset West View)</span>
+              </p>
+              <p class="proj-label">Work done</p>
+              <ul class="proj-works">
+                <li>Hotel reception</li>
+                <li>TNG ceiling</li>
+                <li>Gypsum ceiling</li>
+                <li>Floor tiles</li>
+                <li>Corridor tiles and painting</li>
+                <li>Stairs tiles and railing</li>
+                <li>Glass partition and frosting film</li>
+                <li>Apartment works</li>
+              </ul>
+            </div>
+          </article>
 
           <!-- Kitchen Professionals Limited -->
-          <figure class="project reveal" data-cat="building">
-            <img src="images/project-roof.jpg" alt="Steel roof structure at Kitchen Professionals Limited" loading="lazy" />
-            <figcaption>
-              <em>Kitchen Professionals Limited</em>
-              <strong>Roof &amp; Steel Works</strong>
-              <span class="p-loc">Nairobi</span>
-            </figcaption>
-          </figure>
+          <article class="proj-card reveal" data-cat="building">
+            <div class="proj-gallery">
+              <figure class="proj-cover">
+                <img src="images/project-roof.jpg" alt="Steel roof structure at Kitchen Professionals Limited" loading="lazy" />
+              </figure>
+            </div>
+            <div class="proj-info">
+              <span class="proj-index">03</span>
+              <h3>Kitchen Professionals Limited</h3>
+              <p class="proj-loc">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <span>Nairobi</span>
+              </p>
+              <p class="proj-label">Work done</p>
+              <ul class="proj-works">
+                <li>Roof works</li>
+                <li>Steel works</li>
+              </ul>
+            </div>
+          </article>
 
           <!-- Eka Hotel -->
-          <figure class="project reveal" data-cat="tiling">
-            <img src="images/project-mosaic.jpg" alt="Mosaic bathroom wall tiles at Eka Hotel" loading="lazy" />
-            <figcaption>
-              <em>Eka Hotel</em>
-              <strong>Bathroom Tile Works</strong>
-              <span class="p-loc">Nairobi</span>
-            </figcaption>
-          </figure>
+          <article class="proj-card reveal" data-cat="hospitality tiling">
+            <div class="proj-gallery">
+              <figure class="proj-cover">
+                <img src="images/project-mosaic.jpg" alt="Mosaic bathroom wall tiles at Eka Hotel" loading="lazy" />
+              </figure>
+            </div>
+            <div class="proj-info">
+              <span class="proj-index">04</span>
+              <h3>Eka Hotel</h3>
+              <p class="proj-loc">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <span>Nairobi</span>
+              </p>
+              <p class="proj-label">Work done</p>
+              <ul class="proj-works">
+                <li>Bathroom tile works</li>
+              </ul>
+            </div>
+          </article>
 
-          <!-- Cabinetry, doors, nets -->
-          <figure class="project reveal" data-cat="cabinetry">
-            <img src="images/hero-kitchen.jpg" alt="Fitted kitchen cabinet with island" loading="lazy" />
-            <figcaption>
-              <em>Kitchen Cabinet Works</em>
-              <strong>Kitchen Cabinet</strong>
-              <span class="p-loc">Nairobi</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="cabinetry">
-            <img src="images/project-door.jpg" alt="Timber door works in a corridor" loading="lazy" />
-            <figcaption>
-              <em>Door Works</em>
-              <strong>Timber Doors</strong>
-              <span class="p-loc">Nairobi</span>
-            </figcaption>
-          </figure>
-          <figure class="project reveal" data-cat="building">
-            <img src="images/project-nets.jpg" alt="Window insect nets fitted on frames" loading="lazy" />
-            <figcaption>
-              <em>New Arrival</em>
-              <strong>Window Insect Nets</strong>
-              <span class="p-loc">Nairobi</span>
-            </figcaption>
-          </figure>
+          <!-- Kitchen cabinet, timber doors and window insect nets -->
+          <article class="proj-card reveal" data-cat="cabinetry building">
+            <div class="proj-gallery">
+              <figure class="proj-cover">
+                <img src="images/hero-kitchen.jpg" alt="Fitted kitchen cabinet with island" loading="lazy" />
+              </figure>
+              <div class="proj-thumbs">
+                <figure><img src="images/project-door.jpg" alt="Timber door works in a corridor" loading="lazy" /></figure>
+                <figure><img src="images/project-nets.jpg" alt="Window insect nets fitted on frames" loading="lazy" /></figure>
+              </div>
+            </div>
+            <div class="proj-info">
+              <span class="proj-index">05</span>
+              <h3>Kitchen Cabinet, Timber Doors &amp; Window Insect Nets</h3>
+              <p class="proj-loc">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <span>Nairobi</span>
+              </p>
+              <p class="proj-label">Work done</p>
+              <ul class="proj-works">
+                <li>Kitchen cabinet</li>
+                <li>Timber doors</li>
+                <li>Window insect nets</li>
+              </ul>
+            </div>
+          </article>
         </div>
 
         <p class="projects-note reveal">At Radisson Blu and Britam Service Apartment, Sentrim was the main contractor and Yoonek Interiors supervised the works on site.</p>
