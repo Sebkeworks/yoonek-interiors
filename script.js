@@ -126,3 +126,71 @@ if ("IntersectionObserver" in window) {
 } else {
   revealEls.forEach((el) => el.classList.add("visible"));
 }
+
+// Stagger the service list reveal
+document.querySelectorAll(".services-list").forEach((list) => {
+  list.querySelectorAll(".service").forEach((el, i) => {
+    el.style.transitionDelay = i * 55 + "ms";
+  });
+});
+document.querySelectorAll(".service").forEach((el) => {
+  el.addEventListener("transitionend", () => {
+    el.style.transitionDelay = "";
+  });
+});
+
+// Scroll progress bar, hero parallax and nav highlight
+const scrollBar = document.getElementById("scrollBar");
+const heroEl = document.querySelector(".hero");
+const heroBg = document.querySelector(".hero-bg");
+const heroCopy = document.querySelector(".hero-copy");
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function onScroll() {
+  const y = window.scrollY || document.documentElement.scrollTop;
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  if (scrollBar) {
+    scrollBar.style.width = (max > 0 ? Math.min(100, (y / max) * 100) : 0) + "%";
+  }
+  if (reduceMotion || !heroEl) return;
+  if (window.innerWidth > 900 && y < heroEl.offsetHeight) {
+    if (heroBg) heroBg.style.translate = "0 " + y * 0.22 + "px";
+    if (heroCopy) {
+      heroCopy.style.translate = "0 " + y * -0.09 + "px";
+      heroCopy.style.opacity = String(Math.max(0, 1 - y / (heroEl.offsetHeight * 0.8)));
+    }
+  }
+}
+
+let scrollTick = false;
+window.addEventListener("scroll", () => {
+  if (scrollTick) return;
+  scrollTick = true;
+  requestAnimationFrame(() => {
+    onScroll();
+    scrollTick = false;
+  });
+}, { passive: true });
+window.addEventListener("resize", onScroll);
+onScroll();
+
+// Mark the menu link of the section in view
+const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+const spySections = Array.from(navLinks)
+  .map((a) => document.querySelector(a.getAttribute("href")))
+  .filter(Boolean);
+
+if ("IntersectionObserver" in window && spySections.length) {
+  const spy = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach((a) => {
+          a.classList.toggle("current", a.getAttribute("href") === "#" + entry.target.id);
+        });
+      });
+    },
+    { rootMargin: "-45% 0px -50% 0px" }
+  );
+  spySections.forEach((s) => spy.observe(s));
+}
